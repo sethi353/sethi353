@@ -8,6 +8,12 @@
 <h1 align="center">Hi 👋, I'm Sethi Saha</h1>
 <h3 align="center">A passionate full Stack developer from Bangladesh</h3>
 
+### About Me
+- I am exploring **Next.js** and modern web development.
+- I’m working on a **tourism website** project.
+- I enjoy solving **algorithm challenges** and learning new technologies.
+
+
 <img align="right" alt="Coding" width="400" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2S7veEUry2Zt7ICEMoUbDYGmWbEcF8TxDog&s">
 
 <p align="left">
@@ -21,6 +27,11 @@
   <a href="https://www.youtube.com/@sethisaha" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="40" />
   </a>
+
+  <a href="https://github.com/sethi353" target="_blank">
+  <img align="center" src="https://cdn.jsdelivr.net/npm/simple-icons@v10/icons/github.svg" alt="GitHub" height="30" width="40" />
+</a>
+
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
@@ -99,3 +110,10 @@
   </tr>
 
 </table>
+
+<h3 align="left">GitHub Stats:</h3>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=sethi353&show_icons=true&theme=radical" alt="GitHub stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sethi353&theme=radical" alt="GitHub Streak" />
+</p>
+
